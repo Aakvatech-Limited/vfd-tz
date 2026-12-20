@@ -28,6 +28,7 @@ class TestVFDInvoicePostingInfo(UnitTestCase):
 
 		filters = mock_get_all.call_args.kwargs["filters"]
 		self.assertEqual(filters["ackcode"], 0)
+		self.assertEqual(filters["resend_of"], ["is", "not set"])
 
 	@patch("vfd_tz.vfd_tz.api.sales_invoice.frappe.db.commit")
 	@patch("vfd_tz.vfd_tz.api.sales_invoice.frappe.get_all")
