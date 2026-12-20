@@ -21,6 +21,10 @@ The app extends ERPNext Sales Invoice processing with VFD-specific controls and 
 - Storage of VFD receipt, verification, posting, date/time and Z-report information on the Sales Invoice
 - Optional serial-number submission to TRA where applicable
 
+### Controlled TRA retransmission
+
+System Managers can use **VFD → Resend to TRA** for an already acknowledged Sales Invoice confirmed missing at TRA. The original signed receipt and GC are replayed and every attempt is recorded separately. See the [TRA resend operating guide](docs/tra-resend.md).
+
 ### Customer tax information
 
 Customer records are extended with VFD customer identification fields. The app validates and normalizes customer tax identification information during Customer validation.

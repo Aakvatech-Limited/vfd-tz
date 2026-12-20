@@ -285,6 +285,7 @@ def _recover_successful_vfd_posting(doc):
 		filters={
 			"sales_invoice": doc.name,
 			"ackcode": 0,
+			"resend_of": ["is", "not set"],
 		},
 		fields=["name", "rctnum"],
 		page_length=1,

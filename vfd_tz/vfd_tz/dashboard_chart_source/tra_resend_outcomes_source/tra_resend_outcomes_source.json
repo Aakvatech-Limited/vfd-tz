@@ -1,0 +1,7 @@
+{
+ "doctype": "Dashboard Chart Source",
+ "name": "TRA Resend Outcomes Source",
+ "module": "vfd-tz",
+ "source_name": "TRA Resend Outcomes Source",
+ "timeseries": 0
+}

@@ -15,6 +15,13 @@
   "rctnum",
   "date",
   "time",
+  "resend_section",
+  "resend_of",
+  "resend_state",
+  "resend_column",
+  "resend_reason",
+  "resend_request_id",
+  "resend_confirmed_uncertain",
   "section_break_8",
   "efdmssignature",
   "section_break_10",
@@ -107,10 +114,61 @@
    "label": "VFD Tax Invoice",
    "options": "VFD Tax Invoice",
    "read_only": 1
+  },
+  {
+   "fieldname": "resend_section",
+   "fieldtype": "Section Break",
+   "label": "TRA Resend Audit",
+   "collapsible": 1,
+   "depends_on": "eval:doc.resend_of"
+  },
+  {
+   "fieldname": "resend_of",
+   "fieldtype": "Link",
+   "label": "Original Posting Info",
+   "options": "VFD Invoice Posting Info",
+   "read_only": 1,
+   "no_copy": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "resend_state",
+   "fieldtype": "Select",
+   "label": "Resend Outcome",
+   "options": "\nIn Progress\nAccepted\nRejected\nUnknown",
+   "read_only": 1,
+   "no_copy": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "resend_column",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "resend_reason",
+   "fieldtype": "Small Text",
+   "label": "Resend Reason",
+   "read_only": 1,
+   "no_copy": 1
+  },
+  {
+   "fieldname": "resend_request_id",
+   "fieldtype": "Data",
+   "label": "Request ID",
+   "read_only": 1,
+   "no_copy": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "resend_confirmed_uncertain",
+   "fieldtype": "Check",
+   "label": "Prior Uncertain Attempt Verified with TRA",
+   "read_only": 1,
+   "no_copy": 1
   }
  ],
  "links": [],
- "modified": "2022-11-25 12:46:56.831624",
+ "modified": "2026-12-20 00:00:00.000000",
  "modified_by": "Administrator",
  "module": "vfd-tz",
  "name": "VFD Invoice Posting Info",
