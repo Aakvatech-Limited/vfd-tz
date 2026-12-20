@@ -25,3 +25,5 @@ On a disposable v16 site with a TRA test/stub endpoint, verify the permitted and
 ## Operational measures
 
 The native Posting Info history list supports filtering by original receipt and resend outcome. Count resend attempts using only records with `resend_of` set, grouped by `resend_state`, creation time and company via the linked Sales Invoice. Receipt-level counts must deduplicate by Sales Invoice; they are not counts of fiscal receipts or sales. Dedicated role/company-scoped BI cards/charts/dashboard and native navigation exports require installed-site validation before release readiness.
+
+For the new operational dashboard and separate resend audit metrics, see [VFD Analytics](vfd-operations-dashboard.md).

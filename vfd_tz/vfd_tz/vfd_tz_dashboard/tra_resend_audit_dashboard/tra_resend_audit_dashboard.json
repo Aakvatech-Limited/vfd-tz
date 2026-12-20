@@ -1,0 +1,35 @@
+{
+ "doctype": "Dashboard",
+ "name": "TRA Resend Audit Dashboard",
+ "module": "vfd-tz",
+ "dashboard_name": "TRA Resend Audit Dashboard",
+ "is_standard": 1,
+ "is_default": 0,
+ "cards": [
+  {
+   "card": "TRA Resend Attempts"
+  },
+  {
+   "card": "TRA Resend Accepted"
+  },
+  {
+   "card": "TRA Resend Rejected"
+  },
+  {
+   "card": "TRA Resend Uncertain"
+  },
+  {
+   "card": "TRA Resend Unique Invoices"
+  }
+ ],
+ "charts": [
+  {
+   "chart": "TRA Resend Outcomes",
+   "width": "Full"
+  },
+  {
+   "chart": "TRA Resend Daily Trend",
+   "width": "Full"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "doctype": "Dashboard Chart",
+ "name": "VFD Posting Failure Trend",
+ "module": "vfd-tz",
+ "chart_name": "VFD Posting Failure Trend",
+ "chart_type": "Custom",
+ "source": "VFD Posting Failure Trend Source",
+ "type": "Line",
+ "timeseries": 0,
+ "is_standard": 1,
+ "is_public": 0,
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "document_type": "VFD Invoice Posting Info",
+ "filters_json": "{}",
+ "dynamic_filters_json": "{}"
+}

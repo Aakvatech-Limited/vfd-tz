@@ -1,0 +1,44 @@
+{
+ "doctype": "Dashboard",
+ "name": "VFD Operations",
+ "module": "vfd-tz",
+ "dashboard_name": "VFD Operations",
+ "is_standard": 1,
+ "is_default": 0,
+ "cards": [
+  {
+   "card": "Sales Invoices Pending"
+  },
+  {
+   "card": "Sales Invoices Failed"
+  },
+  {
+   "card": "VFD Tax Invoices Pending"
+  },
+  {
+   "card": "VFD Tax Invoices Failed"
+  },
+  {
+   "card": "Z Reports Pending"
+  },
+  {
+   "card": "Z Reports Failed"
+  },
+  {
+   "card": "Invoice Posting Failures 30d"
+  },
+  {
+   "card": "Z Report Posting Failures 30d"
+  }
+ ],
+ "charts": [
+  {
+   "chart": "VFD Posting Failure Trend",
+   "width": "Full"
+  },
+  {
+   "chart": "VFD Current Queue",
+   "width": "Full"
+  }
+ ]
+}

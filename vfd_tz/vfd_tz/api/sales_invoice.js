@@ -6,6 +6,13 @@ frappe.ui.form.on("Sales Invoice", {
     frm.trigger("make_vfd_btn");
   },
   make_vfd_btn: function (frm) {
+    if (frappe.user.has_role("System Manager")) {
+      frm.add_custom_button(
+        __("VFD Operations Dashboard"),
+        () => frappe.set_route("dashboard-view", "VFD Operations"),
+        __("VFD")
+      );
+    }
     if (
       frm.doc.docstatus === 1 &&
       frm.doc.vfd_status === "Success" &&

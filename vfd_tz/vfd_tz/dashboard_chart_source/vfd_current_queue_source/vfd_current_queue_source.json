@@ -1,0 +1,7 @@
+{
+ "doctype": "Dashboard Chart Source",
+ "name": "VFD Current Queue Source",
+ "module": "vfd-tz",
+ "source_name": "VFD Current Queue Source",
+ "timeseries": 0
+}

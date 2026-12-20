@@ -1,0 +1,7 @@
+{
+ "doctype": "Dashboard Chart Source",
+ "name": "TRA Resend Daily Trend Source",
+ "module": "vfd-tz",
+ "source_name": "TRA Resend Daily Trend Source",
+ "timeseries": 0
+}

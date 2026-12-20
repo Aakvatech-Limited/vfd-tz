@@ -1,0 +1,7 @@
+{
+ "doctype": "Dashboard Chart Source",
+ "name": "VFD Posting Failure Trend Source",
+ "module": "vfd-tz",
+ "source_name": "VFD Posting Failure Trend Source",
+ "timeseries": 0
+}

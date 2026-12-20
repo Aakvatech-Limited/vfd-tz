@@ -1,0 +1,116 @@
+{
+ "doctype": "Workspace",
+ "name": "VFD Analytics",
+ "module": "vfd-tz",
+ "label": "VFD Analytics",
+ "title": "VFD Analytics",
+ "public": 1,
+ "is_hidden": 0,
+ "icon": "chart",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "content": "[{\"id\": \"vfd-001\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"VFD Operations\", \"col\": 3}}, {\"id\": \"vfd-002\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"TRA Resend Audit Dashboard\", \"col\": 3}}, {\"id\": \"vfd-003\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"VFD Operations Exceptions\", \"col\": 3}}, {\"id\": \"vfd-004\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"TRA Resend Audit\", \"col\": 3}}, {\"id\": \"vfd-005\", \"type\": \"header\", \"data\": {\"text\": \"VFD Operations\", \"col\": 12}}, {\"id\": \"vfd-006\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Sales Invoices Pending\", \"col\": 4}}, {\"id\": \"vfd-007\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Sales Invoices Failed\", \"col\": 4}}, {\"id\": \"vfd-008\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"VFD Tax Invoices Pending\", \"col\": 4}}, {\"id\": \"vfd-009\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"VFD Tax Invoices Failed\", \"col\": 4}}, {\"id\": \"vfd-010\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Z Reports Pending\", \"col\": 4}}, {\"id\": \"vfd-011\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Z Reports Failed\", \"col\": 4}}, {\"id\": \"vfd-012\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Invoice Posting Failures 30d\", \"col\": 4}}, {\"id\": \"vfd-013\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Z Report Posting Failures 30d\", \"col\": 4}}, {\"id\": \"vfd-014\", \"type\": \"chart\", \"data\": {\"chart_name\": \"VFD Posting Failure Trend\", \"col\": 12}}, {\"id\": \"vfd-015\", \"type\": \"chart\", \"data\": {\"chart_name\": \"VFD Current Queue\", \"col\": 12}}, {\"id\": \"vfd-016\", \"type\": \"header\", \"data\": {\"text\": \"TRA Resend Audit (separate from fiscal postings)\", \"col\": 12}}, {\"id\": \"vfd-017\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"TRA Resend Attempts\", \"col\": 4}}, {\"id\": \"vfd-018\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"TRA Resend Accepted\", \"col\": 4}}, {\"id\": \"vfd-019\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"TRA Resend Rejected\", \"col\": 4}}, {\"id\": \"vfd-020\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"TRA Resend Uncertain\", \"col\": 4}}, {\"id\": \"vfd-021\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"TRA Resend Unique Invoices\", \"col\": 4}}, {\"id\": \"vfd-022\", \"type\": \"chart\", \"data\": {\"chart_name\": \"TRA Resend Outcomes\", \"col\": 12}}, {\"id\": \"vfd-023\", \"type\": \"chart\", \"data\": {\"chart_name\": \"TRA Resend Daily Trend\", \"col\": 12}}]",
+ "shortcuts": [
+  {
+   "label": "VFD Operations",
+   "type": "Dashboard",
+   "link_to": "VFD Operations",
+   "color": "Grey"
+  },
+  {
+   "label": "TRA Resend Audit Dashboard",
+   "type": "Dashboard",
+   "link_to": "TRA Resend Audit Dashboard",
+   "color": "Grey"
+  },
+  {
+   "label": "VFD Operations Exceptions",
+   "type": "Report",
+   "link_to": "VFD Operations Exceptions",
+   "color": "Grey"
+  },
+  {
+   "label": "TRA Resend Audit",
+   "type": "Report",
+   "link_to": "TRA Resend Audit",
+   "color": "Grey"
+  }
+ ],
+ "number_cards": [
+  {
+   "number_card_name": "Sales Invoices Pending",
+   "label": "Sales Invoices Pending"
+  },
+  {
+   "number_card_name": "Sales Invoices Failed",
+   "label": "Sales Invoices Failed"
+  },
+  {
+   "number_card_name": "VFD Tax Invoices Pending",
+   "label": "VFD Tax Invoices Pending"
+  },
+  {
+   "number_card_name": "VFD Tax Invoices Failed",
+   "label": "VFD Tax Invoices Failed"
+  },
+  {
+   "number_card_name": "Z Reports Pending",
+   "label": "Z Reports Pending"
+  },
+  {
+   "number_card_name": "Z Reports Failed",
+   "label": "Z Reports Failed"
+  },
+  {
+   "number_card_name": "Invoice Posting Failures 30d",
+   "label": "Invoice Posting Failures 30d"
+  },
+  {
+   "number_card_name": "Z Report Posting Failures 30d",
+   "label": "Z Report Posting Failures 30d"
+  },
+  {
+   "number_card_name": "TRA Resend Attempts",
+   "label": "TRA Resend Attempts"
+  },
+  {
+   "number_card_name": "TRA Resend Accepted",
+   "label": "TRA Resend Accepted"
+  },
+  {
+   "number_card_name": "TRA Resend Rejected",
+   "label": "TRA Resend Rejected"
+  },
+  {
+   "number_card_name": "TRA Resend Uncertain",
+   "label": "TRA Resend Uncertain"
+  },
+  {
+   "number_card_name": "TRA Resend Unique Invoices",
+   "label": "TRA Resend Unique Invoices"
+  }
+ ],
+ "charts": [
+  {
+   "chart_name": "VFD Posting Failure Trend",
+   "label": "VFD Posting Failure Trend"
+  },
+  {
+   "chart_name": "VFD Current Queue",
+   "label": "VFD Current Queue"
+  },
+  {
+   "chart_name": "TRA Resend Outcomes",
+   "label": "TRA Resend Outcomes"
+  },
+  {
+   "chart_name": "TRA Resend Daily Trend",
+   "label": "TRA Resend Daily Trend"
+  }
+ ],
+ "type": "Workspace",
+ "standard": 1
+}
