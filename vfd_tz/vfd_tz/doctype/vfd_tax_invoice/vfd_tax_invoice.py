@@ -65,7 +65,7 @@ class VFDTaxInvoice(Document):
 			frappe.throw(_("This invoice cannot be canceled"))
 
 
-@frappe.whitelist()
+@frappe.whitelist(methods=["POST"])
 def enqueue_posting_vfd_invoice(invoice_name):
 	doc = frappe.get_doc("VFD Tax Invoice", invoice_name)
 	if doc.is_return or doc.is_not_vfd_invoice:
