@@ -59,6 +59,8 @@ doctype_js = {
 # before_install = "vfd_tz.install.before_install"
 # after_install = "vfd_tz.install.after_install"
 
+after_migrate = ["vfd_tz.migrate.restore_posting_info_link"]
+
 # Desk Notifications
 # ------------------
 # See frappe.core.notifications.get_notification_config
