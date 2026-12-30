@@ -160,11 +160,15 @@ function resend_to_tra(frm) {
             const result = r.message;
             if (result.state === "Accepted") {
               frappe.msgprint(
-                __("TRA accepted the replay. Verify the original receipt on TRA.")
+                __(
+                  "TRA accepted the replay. Verify the original receipt on TRA."
+                )
               );
             } else {
               frappe.msgprint(
-                __("Resend not confirmed. Check TRA before taking any further action.")
+                __(
+                  "Resend not confirmed. Check TRA before taking any further action."
+                )
               );
             }
             frappe.set_route(
