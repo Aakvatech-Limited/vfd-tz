@@ -18,7 +18,7 @@ class VFDToken(Document):
 	pass
 
 
-@frappe.whitelist()
+@frappe.whitelist(methods=["POST"])
 def get_token(company, force=False):
 	frappe.has_permission("VFD Registration", throw=True)
 
